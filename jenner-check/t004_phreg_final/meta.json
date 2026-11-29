@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_phreg_final",
+  "source_file": "BSTA662 HW3.sas",
+  "source_blob_sha": "543ad985406a6740d75664ee5241d53927730b79",
+  "source_commit": "9412174281a325fd3d93dfab28a891539a251bf2",
+  "notes": "The final PROC PHREG model (age gender hr diasbp bmi sho chf, ties=exact) from BSTA662 HW3.sas; the whas500.csv import is replaced by 60 mock WHAS500-shaped rows (data step with datalines); the PROC step is unchanged."
+}

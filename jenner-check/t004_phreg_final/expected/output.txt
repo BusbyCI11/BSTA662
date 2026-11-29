@@ -1,0 +1,72 @@
+                                                   The Jenner System               07:47 Sunday, November 29, 2026     1
+
+                                                  The PHREG Procedure
+                                                   Model Information        
+
+                                            Data Set            WORK.WHAS500
+                                            Dependent Variable  lenfol      
+                                            Censoring Variable  fstat       
+                                            Censoring Value(s)  0           
+                                            Ties Handling       EXACT       
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                Class Level Information       
+
+                                                              Design Variables
+                                          Class     Value                     
+                                          --------  --------  ----------------
+                                          gender    0                        1
+                                                    1                        0
+
+                                   Summary of the Number of Event and Censored Values
+
+                                      Total     Event  Censored  Percent Censored
+                                   --------  --------  --------  ----------------
+                                         60        38        22             36.67
+
+                                                  Convergence Status              
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                  Model Fit Statistics             
+
+                                     Criterion  Without Covariates  With Covariates
+                                     ---------  ------------------  ---------------
+                                     -2 LOG L              260.253          234.978
+                                     AIC                   260.253          248.978
+                                     SBC                   260.253          260.441
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     25.2754         7      0.0007
+                                   Score                25.3978         7      0.0006
+                                   Wald                 22.5789         7      0.0020
+
+                                                     Type 3 Tests                  
+
+                                    Effect          DF  Wald Chi-Square  Pr > ChiSq
+                                    --------  --------  ---------------  ----------
+                                    age              1          14.9857      0.0001
+                                    gender           1           0.8226      0.3644
+                                    hr               1           5.5679      0.0183
+                                    diasbp           1           0.8992      0.3430
+                                    bmi              1           1.1560      0.2823
+                                    sho              1           0.3233      0.5696
+                                    chf              1           0.2003      0.6545
+
+                                       Analysis of Maximum Likelihood Estimates                           
+
+             Parameter                  DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio
+             ---------  --------  --------  --------  --------------  ----------  ----------  ------------
+             age                         1   0.06028         0.01557     14.9857      0.0001         1.062
+             gender     0                1  -0.33640         0.37091      0.8226      0.3644         0.714
+             hr                          1   0.02125         0.00901      5.5679      0.0183         1.021
+             diasbp                      1   0.01068         0.01127      0.8992      0.3430         1.011
+             bmi                         1   0.03515         0.03269      1.1560      0.2823         1.036
+             sho                         1   0.25272         0.44448      0.3233      0.5696         1.288
+             chf                         1   0.17241         0.38525      0.2003      0.6545         1.188
+

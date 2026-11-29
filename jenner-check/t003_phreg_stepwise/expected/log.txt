@@ -1,0 +1,29 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* mock WHAS500-shaped rows standing in for the C:\Users\...\whas500.csv the original imports */
+5          data whas500;
+6            input id lenfol fstat age gender hr sysbp diasbp bmi cvd afb sho chf av3 miord mitype los;
+7            datalines;
+68         run;
+NOTE: DATA WORK.WHAS500
+
+NOTE: Processing inline DATALINES (60 lines)
+NOTE: Invalid data for los in line 67 45-47.
+RULE:     ----+----1----+----2----+----3----+----4----+----5
+67        60 1003 1 65 1 81 164 83 22.6 0 1 1 1 0 1 0 13;
+id=60 lenfol=1003 fstat=1 age=65 gender=1 hr=81 sysbp=164 diasbp=83 bmi=22.6 cvd=0 afb=1 sho=1 chf=1 av3=0 miord=1
+mitype=0 los=. _ERROR_=1 _N_=60
+
+NOTE: The data set WORK.WHAS500 has 60 observations and 17 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+69
+70         proc phreg data=whas500;
+71         class gender;
+72         	model lenfol*fstat(0)= age gender hr sysbp diasbp bmi cvd afb sho chf av3 miord mitype los/ties=exact selection=stepwise;
+73         run;
+NOTE: PROC PHREG data=WORK.WHAS500
+
