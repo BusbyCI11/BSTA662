@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-11-29T07:47:09.011167Z",
+  "_captured_run_id": "r_ee7eb376789e48999247d904dce9e7f7",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.WHAS500 has 60 observations and 17 variables.",
+    "NOTE: PROC PHREG data=WORK.WHAS500"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
